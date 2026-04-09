@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dra. Ana Beatriz | Psicóloga Clínica | Psicoterapia com Profundidade e Acolhimento</title>
+<meta name="description" content="Psicóloga clínica especializada em psicoterapia individual para adultos. Atendimento online e presencial com abordagem humanizada e baseada em evidências."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "on-secondary": "#ffffff",
+          "on-surface": "#1b1c1a",
+          "tertiary-container": "#866343",
+          "on-surface-variant": "#41484a",
+          "on-primary": "#ffffff",
+          "tertiary-fixed-dim": "#eabe98",
+          "surface-container": "#f0eeea",
+          "surface-tint": "#3e646e",
+          "secondary-container": "#c8e9c1",
+          "surface-container-low": "#f5f3ef",
+          "secondary-fixed": "#cbebc3",
+          "on-tertiary-fixed-variant": "#5f4023",
+          "on-error-container": "#93000a",
+          "error": "#ba1a1a",
+          "surface-bright": "#fbf9f5",
+          "outline": "#71787a",
+          "inverse-primary": "#a5cdd8",
+          "inverse-surface": "#30312e",
+          "secondary": "#496546",
+          "on-secondary-fixed-variant": "#324d30",
+          "outline-variant": "#c1c8ca",
+          "on-error": "#ffffff",
+          "on-tertiary-container": "#ffe7d5",
+          "surface-dim": "#dbdad6",
+          "on-primary-container": "#caf2fe",
+          "surface": "#fbf9f5",
+          "on-primary-fixed": "#001f26",
+          "on-tertiary": "#ffffff",
+          "primary-fixed-dim": "#a5cdd8",
+          "on-background": "#1b1c1a",
+          "on-primary-fixed-variant": "#254c55",
+          "primary-container": "#4a707a",
+          "tertiary": "#6b4b2d",
+          "primary": "#315861",
+          "secondary-fixed-dim": "#afcfa9",
+          "inverse-on-surface": "#f2f0ec",
+          "surface-container-lowest": "#ffffff",
+          "on-tertiary-fixed": "#2d1601",
+          "surface-variant": "#e4e2de",
+          "on-secondary-container": "#4d6a4a",
+          "surface-container-high": "#eae8e4",
+          "error-container": "#ffdad6",
+          "primary-fixed": "#c1e9f5",
+          "surface-container-highest": "#e4e2de",
+          "on-secondary-fixed": "#062108",
+          "tertiary-fixed": "#ffdcc0",
+          "background": "#fbf9f5"
+        },
+        fontFamily: {
+          "headline": ["Noto Serif"],
+          "body": ["Manrope"],
+          "label": ["Manrope"]
+        },
+        borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  body { font-family: 'Manrope', sans-serif; background-color: #fbf9f5; }
+  h1, h2, h3, h4, .font-serif { font-family: 'Noto Serif', serif; }
+
+  /* Mobile menu */
+  #mobile-menu { display: none; }
+  #mobile-menu.open { display: block; }
+
+  /* Scroll animations */
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Floating card pulse */
+  @keyframes softFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+  .float-card { animation: softFloat 4s ease-in-out infinite; }
+
+  /* Underline hover */
+  .nav-link {
+    position: relative;
+    padding-bottom: 2px;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 0; height: 2px;
+    background: #315861;
+    transition: width 0.3s ease;
+  }
+  .nav-link:hover::after { width: 100%; }
+  .nav-link.active::after { width: 100%; }
+</style>
+</head>
+<body class="text-on-surface">
+
+<!-- ========== NAVIGATION ========== -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f5]/85 backdrop-blur-xl shadow-sm">
+  <nav class="flex justify-between items-center w-full px-6 md:px-10 py-4 max-w-7xl mx-auto">
+    <!-- Logo -->
+    <a href="index.html" class="text-xl md:text-2xl font-serif italic text-primary">Dra. Ana Beatriz</a>
+
+    <!-- Desktop Links -->
+    <div class="hidden md:flex gap-8 items-center font-serif font-medium tracking-tight">
+      <a href="index.html" class="nav-link active text-primary">Início</a>
+      <a href="consultas.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Consultas</a>
+      <a href="cursos.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Cursos</a>
+      <a href="supervisao.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Supervisão</a>
+      <a href="sobre.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Sobre</a>
+    </div>
+
+    <!-- CTA -->
+    <div class="hidden md:flex items-center gap-4">
+      <a href="consultas.html#agendamento" class="bg-primary text-white px-6 py-2.5 rounded-full font-medium hover:scale-95 duration-200 ease-in-out shadow-lg">Agendar Sessão</a>
+    </div>
+
+    <!-- Hamburger -->
+    <button id="menu-toggle" class="md:hidden text-primary" aria-label="Abrir menu">
+      <span class="material-symbols-outlined text-3xl">menu</span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="bg-[#fbf9f5] border-t border-outline-variant/20 px-6 py-6 space-y-4 font-serif">
+    <a href="index.html" class="block text-primary font-medium py-2">Início</a>
+    <a href="consultas.html" class="block text-slate-600 font-medium py-2">Consultas</a>
+    <a href="cursos.html" class="block text-slate-600 font-medium py-2">Cursos</a>
+    <a href="supervisao.html" class="block text-slate-600 font-medium py-2">Supervisão</a>
+    <a href="sobre.html" class="block text-slate-600 font-medium py-2">Sobre</a>
+    <a href="consultas.html#agendamento" class="block bg-primary text-white px-6 py-3 rounded-full font-medium text-center mt-2">Agendar Sessão</a>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<main class="pt-24">
+<section class="relative min-h-[90vh] flex items-center px-6 md:px-10 max-w-7xl mx-auto overflow-hidden">
+  <!-- Background decorative blurs -->
+  <div class="absolute -top-20 -right-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="grid md:grid-cols-2 gap-12 items-center w-full py-16">
+    <!-- Left: Text -->
+    <div class="space-y-8 z-10 reveal">
+      <span class="inline-block text-secondary font-semibold tracking-widest text-xs uppercase">Psicóloga Clínica · CRP 06/000000</span>
+      <h1 class="text-5xl md:text-6xl lg:text-7xl font-serif text-primary leading-tight">
+        Um espaço seguro para quem você <em class="font-normal">realmente é.</em>
+      </h1>
+      <p class="text-lg md:text-xl text-on-surface-variant max-w-lg leading-relaxed">
+        Psicoterapia individual com escuta profunda, acolhimento humano e base científica. Atendimento online e presencial para adultos e jovens adultos.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="consultas.html#agendamento" class="bg-primary text-white px-8 py-4 rounded-full font-semibold text-lg flex items-center gap-2 hover:bg-primary-container transition-all shadow-lg">
+          Agendar Consulta
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </a>
+        <a href="sobre.html" class="border-2 border-primary text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-surface-container transition-all">
+          Conheça meu trabalho
+        </a>
+      </div>
+      <!-- Trust indicators -->
+      <div class="flex flex-wrap gap-6 pt-4">
+        <div class="flex items-center gap-2 text-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-secondary text-lg">verified</span>
+          <span>CFP Credenciada</span>
+        </div>
+        <div class="flex items-center gap-2 text-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-secondary text-lg">psychology</span>
+          <span>TCC & Psicanálise</span>
+        </div>
+        <div class="flex items-center gap-2 text-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-secondary text-lg">videocam</span>
+          <span>Online & Presencial</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Photo -->
+    <div class="relative hidden md:block reveal">
+      <div class="absolute inset-0 bg-secondary/10 rounded-[2rem] -rotate-3 translate-x-4 translate-y-4"></div>
+      <img src="terapeuta.png" alt="Dra. Ana Beatriz – Psicóloga Clínica"
+           class="relative w-full h-[580px] object-cover rounded-[2rem] shadow-2xl object-top"/>
+      <!-- Floating card -->
+      <div class="absolute -bottom-6 -left-6 bg-white p-5 rounded-xl shadow-xl border border-outline-variant/20 backdrop-blur-md max-w-[220px] float-card">
+        <p class="text-tertiary italic font-serif text-sm leading-snug">"Onde a ciência encontra o acolhimento."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHAT I DO (BENTO GRID) ========== -->
+<section class="bg-surface-container-low py-24 px-6 md:px-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 space-y-4 reveal">
+      <p class="text-secondary font-bold text-sm tracking-widest uppercase">Meus Serviços</p>
+      <h2 class="text-4xl md:text-5xl font-serif text-primary">Caminhos para o Autoconhecimento</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 reveal">
+      <!-- Psicoterapia - Large Card -->
+      <div class="md:col-span-8 group relative bg-white rounded-xl p-8 overflow-hidden flex flex-col justify-end hover:shadow-xl transition-all min-h-[300px]">
+        <div class="absolute inset-0 opacity-5 group-hover:opacity-10 transition-opacity">
+          <img src="sala.png" alt="" class="w-full h-full object-cover"/>
+        </div>
+        <div class="relative z-10">
+          <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-primary">favorite</span>
+          </div>
+          <h3 class="text-3xl font-serif text-primary mb-2">Psicoterapia Individual</h3>
+          <p class="text-on-surface-variant max-w-md mb-6">Acompanhamento terapêutico para adultos e jovens adultos, com foco em ansiedade, depressão, autoestima, relacionamentos e transições de vida.</p>
+          <a href="consultas.html" class="text-primary font-bold flex items-center gap-2 group-hover:translate-x-2 transition-transform">
+            Saiba mais <span class="material-symbols-outlined">east</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Supervisão -->
+      <div class="md:col-span-4 bg-primary text-white rounded-xl p-8 flex flex-col justify-between hover:bg-primary-container transition-all">
+        <div class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">psychology</div>
+        <div>
+          <h3 class="text-2xl font-serif mb-2">Supervisão Clínica</h3>
+          <p class="text-on-primary-container opacity-90 mb-4 text-sm">Para psicólogos em formação ou prática, buscando aprofundamento técnico e ético em casos clínicos.</p>
+          <a href="supervisao.html" class="inline-block bg-white text-primary px-4 py-2 rounded-full text-sm font-bold hover:bg-surface-container-low transition-colors">Ver modalidades</a>
+        </div>
+      </div>
+
+      <!-- Cursos -->
+      <div class="md:col-span-4 bg-secondary-container rounded-xl p-8 flex flex-col justify-between hover:shadow-lg transition-all">
+        <div class="material-symbols-outlined text-4xl text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">school</div>
+        <div>
+          <h3 class="text-2xl font-serif text-on-secondary-container mb-2">Cursos & Workshops</h3>
+          <p class="text-on-secondary-fixed-variant opacity-90 mb-4 text-sm">Formação continuada para profissionais e grupos de interesse em saúde mental e desenvolvimento humano.</p>
+          <a href="cursos.html" class="inline-block underline text-sm font-bold text-on-secondary-container">Explorar catálogo</a>
+        </div>
+      </div>
+
+      <!-- Valores -->
+      <div class="md:col-span-8 bg-surface-variant rounded-xl p-8 flex items-center justify-between overflow-hidden relative">
+        <div class="max-w-md">
+          <h3 class="text-2xl font-serif text-primary mb-2">Ética & Humanidade</h3>
+          <p class="text-on-surface-variant">Minha prática é sustentada pela evidência científica, pela ética profissional e pelo respeito irrestrito à singularidade de cada pessoa e sua trajetória.</p>
+        </div>
+        <div class="hidden lg:block w-32 h-32 bg-secondary/20 rounded-full blur-3xl absolute -right-8 -top-8"></div>
+        <span class="material-symbols-outlined text-6xl text-primary/10 select-none">verified_user</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT TEASER ========== -->
+<section class="py-24 px-6 md:px-10 max-w-7xl mx-auto">
+  <div class="grid md:grid-cols-2 gap-16 items-center">
+    <!-- Photo double -->
+    <div class="grid grid-cols-2 gap-4 reveal">
+      <div class="space-y-4">
+        <img src="terapeuta.png" alt="Dra. Ana Beatriz" class="w-full aspect-[3/4] object-cover object-top rounded-xl shadow-lg"/>
+        <div class="p-2">
+          <h4 class="font-serif text-lg text-primary">Dra. Ana Beatriz</h4>
+          <p class="text-xs text-secondary uppercase font-bold tracking-tighter">Psicóloga Clínica</p>
+        </div>
+      </div>
+      <div class="space-y-4 translate-y-12">
+        <img src="sala.png" alt="Consultório" class="w-full aspect-[3/4] object-cover rounded-xl shadow-lg"/>
+        <div class="p-2">
+          <h4 class="font-serif text-lg text-primary">O Consultório</h4>
+          <p class="text-xs text-secondary uppercase font-bold tracking-tighter">Espaço de Cuidado</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Text -->
+    <div class="space-y-8 reveal">
+      <p class="text-secondary font-bold text-sm tracking-widest uppercase">Sobre mim</p>
+      <h2 class="text-4xl md:text-5xl font-serif text-primary leading-tight">Expertise que inspira confiança.</h2>
+      <p class="text-on-surface-variant text-lg">
+        Psicóloga clínica com formação em Terapia Cognitivo-Comportamental e Psicanálise, dedico minha prática à promoção da saúde mental com seriedade científica e profunda humanidade.
+      </p>
+      <ul class="space-y-4">
+        <li class="flex items-start gap-3">
+          <span class="material-symbols-outlined text-secondary">check_circle</span>
+          <span>Formação em TCC e Psicoanálise Contemporânea</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="material-symbols-outlined text-secondary">check_circle</span>
+          <span>Atendimento de adultos, jovens adultos e profissionais</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="material-symbols-outlined text-secondary">check_circle</span>
+          <span>Sigilo, ética e presença em cada sessão</span>
+        </li>
+      </ul>
+      <a href="sobre.html" class="inline-block bg-surface-container-high text-primary px-6 py-3 rounded-full font-medium hover:bg-surface-variant transition-colors">Conheça minha história completa</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== QUOTE ========== -->
+<section class="py-24 px-6 md:px-10 bg-[#fbf9f5]">
+  <div class="max-w-5xl mx-auto reveal">
+    <div class="bg-surface-container-high p-12 md:p-20 rounded-tl-[3rem] rounded-br-xl relative shadow-sm">
+      <span class="material-symbols-outlined absolute top-10 left-10 text-6xl text-primary/10">format_quote</span>
+      <blockquote class="text-3xl md:text-4xl font-serif text-tertiary leading-snug italic text-center relative z-10">
+        "A saúde mental não é a ausência de conflitos, mas a capacidade de navegá-los com consciência, coragem e autocompaixão."
+      </blockquote>
+      <p class="text-center mt-8 text-secondary font-bold tracking-widest uppercase text-sm">— Dra. Ana Beatriz</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section class="py-24 px-6 md:px-10 max-w-7xl mx-auto">
+  <div class="text-center mb-16 reveal">
+    <p class="text-secondary font-bold text-sm tracking-widest uppercase mb-4">Relatos de Jornada</p>
+    <h2 class="text-3xl md:text-4xl font-serif text-primary">O que dizem meus pacientes</h2>
+  </div>
+  <div class="grid md:grid-cols-3 gap-8 reveal">
+    <!-- T1 -->
+    <div class="bg-surface-container-low p-8 rounded-xl space-y-4 hover:shadow-lg transition-all">
+      <div class="flex text-tertiary gap-1">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+      </div>
+      <p class="italic text-on-surface-variant">"Encontrei nesse espaço um acolhimento que nunca tinha experienciado antes. A Ana Beatriz tem um dom para escutar sem julgar e me ajudar a me compreender melhor."</p>
+      <p class="text-sm font-bold text-secondary">— Paciente, 34 anos</p>
+    </div>
+    <!-- T2 -->
+    <div class="bg-surface-container-low p-8 rounded-xl space-y-4 hover:shadow-lg transition-all">
+      <div class="flex text-tertiary gap-1">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+      </div>
+      <p class="italic text-on-surface-variant">"As sessões online são tão acolhedoras quanto presenciais. Me sinto segura e compreendida em cada encontro. A terapia mudou minha relação comigo mesma."</p>
+      <p class="text-sm font-bold text-secondary">— Paciente, 28 anos</p>
+    </div>
+    <!-- T3 -->
+    <div class="bg-surface-container-low p-8 rounded-xl space-y-4 hover:shadow-lg transition-all">
+      <div class="flex text-tertiary gap-1">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+      </div>
+      <p class="italic text-on-surface-variant">"O grupo de estudos de supervisão que participo é excepcional. A profundidade do olhar clínico e o rigor ético fazem toda a diferença na minha prática."</p>
+      <p class="text-sm font-bold text-secondary">— Psicóloga em Formação, São Paulo</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="py-24 px-6 md:px-10 max-w-7xl mx-auto mb-16">
+  <div class="bg-primary rounded-[3rem] p-12 md:p-24 text-center text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-primary via-primary to-secondary opacity-60"></div>
+    <div class="relative z-10 max-w-2xl mx-auto space-y-8">
+      <h2 class="text-4xl md:text-6xl font-serif leading-tight">Pronta para começar sua jornada?</h2>
+      <p class="text-xl text-on-primary-container">Entre em contato e dê o primeiro passo em direção ao autoconhecimento e à saúde mental que você merece.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="consultas.html#agendamento" class="bg-white text-primary px-10 py-5 rounded-full font-bold text-lg hover:scale-105 transition-transform">Agendar Primeira Sessão</a>
+        <a href="https://wa.me/5511999999999" target="_blank" class="bg-primary-container text-white border border-white/20 px-10 py-5 rounded-full font-bold text-lg hover:bg-white/10 transition-colors">
+          <span class="flex items-center gap-2 justify-center">
+            <span class="material-symbols-outlined">chat</span>
+            WhatsApp
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-[#f5f3ef] w-full border-t border-outline-variant/20">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-6 md:px-10 py-16 max-w-7xl mx-auto font-sans text-sm tracking-wide">
+    <div class="space-y-6">
+      <div class="text-xl font-serif text-primary italic">Dra. Ana Beatriz</div>
+      <p class="text-slate-500">Psicóloga Clínica · CRP 06/000000<br/>Excelência em psicoterapia com profundidade humana e rigor científico.</p>
+      <div class="flex gap-4">
+        <a href="https://instagram.com" target="_blank" class="text-primary hover:opacity-70 transition-opacity" aria-label="Instagram">
+          <span class="material-symbols-outlined">photo_camera</span>
+        </a>
+        <a href="mailto:contato@dranabeatriz.com.br" class="text-primary hover:opacity-70 transition-opacity" aria-label="E-mail">
+          <span class="material-symbols-outlined">alternate_email</span>
+        </a>
+        <a href="https://wa.me/5511999999999" target="_blank" class="text-primary hover:opacity-70 transition-opacity" aria-label="WhatsApp">
+          <span class="material-symbols-outlined">chat</span>
+        </a>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold text-primary uppercase tracking-widest text-xs">Serviços</h4>
+      <ul class="space-y-2">
+        <li><a href="consultas.html" class="text-slate-500 hover:text-secondary transition-all">Psicoterapia Online</a></li>
+        <li><a href="consultas.html" class="text-slate-500 hover:text-secondary transition-all">Psicoterapia Presencial</a></li>
+        <li><a href="supervisao.html" class="text-slate-500 hover:text-secondary transition-all">Supervisão Clínica</a></li>
+        <li><a href="cursos.html" class="text-slate-500 hover:text-secondary transition-all">Cursos & Workshops</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold text-primary uppercase tracking-widest text-xs">Institucional</h4>
+      <ul class="space-y-2">
+        <li><a href="sobre.html" class="text-slate-500 hover:text-secondary transition-all">Sobre mim</a></li>
+        <li><a href="#" class="text-slate-500 hover:text-secondary transition-all">Política de Privacidade</a></li>
+        <li><a href="#" class="text-slate-500 hover:text-secondary transition-all">Termos de Uso</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold text-primary uppercase tracking-widest text-xs">Newsletter</h4>
+      <p class="text-slate-500">Receba reflexões sobre saúde mental mensalmente.</p>
+      <div class="flex gap-2">
+        <input type="email" placeholder="Seu e-mail" class="bg-white border-none rounded-lg px-4 py-2 w-full text-sm focus:ring-2 focus:ring-primary/30 outline-none"/>
+        <button class="bg-secondary text-white px-4 py-2 rounded-lg">
+          <span class="material-symbols-outlined text-sm">send</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 md:px-10 py-6 border-t border-slate-200 text-center">
+    <p class="text-slate-500 text-xs">© 2025 Dra. Ana Beatriz – Psicóloga Clínica. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  toggle.addEventListener('click', () => menu.classList.toggle('open'));
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

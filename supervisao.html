@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Supervisão Clínica | Dra. Ana Beatriz – Psicóloga Clínica</title>
+<meta name="description" content="Supervisão clínica individual e em grupo para psicólogos. Apoio técnico e ético para aprimorar sua prática clínica com segurança e profundidade."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "on-secondary":"#ffffff","on-surface":"#1b1c1a","tertiary-container":"#866343","on-surface-variant":"#41484a","on-primary":"#ffffff","tertiary-fixed-dim":"#eabe98","surface-container":"#f0eeea","surface-tint":"#3e646e","secondary-container":"#c8e9c1","surface-container-low":"#f5f3ef","secondary-fixed":"#cbebc3","on-tertiary-fixed-variant":"#5f4023","on-error-container":"#93000a","error":"#ba1a1a","surface-bright":"#fbf9f5","outline":"#71787a","inverse-primary":"#a5cdd8","inverse-surface":"#30312e","secondary":"#496546","on-secondary-fixed-variant":"#324d30","outline-variant":"#c1c8ca","on-error":"#ffffff","on-tertiary-container":"#ffe7d5","surface-dim":"#dbdad6","on-primary-container":"#caf2fe","surface":"#fbf9f5","on-primary-fixed":"#001f26","on-tertiary":"#ffffff","primary-fixed-dim":"#a5cdd8","on-background":"#1b1c1a","on-primary-fixed-variant":"#254c55","primary-container":"#4a707a","tertiary":"#6b4b2d","primary":"#315861","secondary-fixed-dim":"#afcfa9","inverse-on-surface":"#f2f0ec","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#2d1601","surface-variant":"#e4e2de","on-secondary-container":"#4d6a4a","surface-container-high":"#eae8e4","error-container":"#ffdad6","primary-fixed":"#c1e9f5","surface-container-highest":"#e4e2de","on-secondary-fixed":"#062108","tertiary-fixed":"#ffdcc0","background":"#fbf9f5"
+        },
+        fontFamily:{"headline":["Noto Serif"],"body":["Manrope"],"label":["Manrope"]},
+        borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}
+  body{font-family:'Manrope',sans-serif;background-color:#fbf9f5;}
+  h1,h2,h3,h4{font-family:'Noto Serif',serif;}
+  #mobile-menu{display:none;}#mobile-menu.open{display:block;}
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+  .nav-link{position:relative;padding-bottom:2px;}
+  .nav-link::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:#315861;transition:width .3s ease;}
+  .nav-link.active::after,.nav-link:hover::after{width:100%;}
+</style>
+</head>
+<body class="bg-background text-on-surface">
+
+<!-- ========== NAVIGATION ========== -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f5]/85 backdrop-blur-xl shadow-sm">
+  <nav class="flex justify-between items-center w-full px-6 md:px-10 py-4 max-w-7xl mx-auto">
+    <a href="index.html" class="text-xl md:text-2xl font-serif italic text-primary">Dra. Ana Beatriz</a>
+    <div class="hidden md:flex gap-8 items-center font-serif font-medium tracking-tight">
+      <a href="index.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Início</a>
+      <a href="consultas.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Consultas</a>
+      <a href="cursos.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Cursos</a>
+      <a href="supervisao.html" class="nav-link active text-primary">Supervisão</a>
+      <a href="sobre.html" class="nav-link text-slate-600 hover:text-primary transition-colors duration-300">Sobre</a>
+    </div>
+    <div class="hidden md:flex items-center gap-4">
+      <a href="consultas.html#agendamento" class="bg-primary text-white px-6 py-2.5 rounded-full font-medium hover:scale-95 duration-200 ease-in-out shadow-lg">Agendar Sessão</a>
+    </div>
+    <button id="menu-toggle" class="md:hidden text-primary" aria-label="Abrir menu">
+      <span class="material-symbols-outlined text-3xl">menu</span>
+    </button>
+  </nav>
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="bg-[#fbf9f5] border-t border-outline-variant/20 px-6 py-6 space-y-4 font-serif">
+    <a href="index.html" class="block text-slate-600 font-medium py-2">Início</a>
+    <a href="consultas.html" class="block text-slate-600 font-medium py-2">Consultas</a>
+    <a href="cursos.html" class="block text-slate-600 font-medium py-2">Cursos</a>
+    <a href="supervisao.html" class="block text-primary font-medium py-2">Supervisão</a>
+    <a href="sobre.html" class="block text-slate-600 font-medium py-2">Sobre</a>
+    <a href="consultas.html#agendamento" class="block bg-primary text-white px-6 py-3 rounded-full font-medium text-center mt-2">Agendar Sessão</a>
+  </div>
+</header>
+
+<main class="pt-24">
+
+<!-- HERO -->
+<section class="relative px-6 md:px-10 py-24 overflow-hidden">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+    <div class="md:w-3/5 space-y-8 reveal">
+      <span class="inline-block px-4 py-1.5 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold tracking-widest uppercase">Desenvolvimento Profissional</span>
+      <h1 class="text-5xl md:text-7xl leading-tight text-primary">O amparo ético e técnico para sua <span class="italic">excelência clínica.</span></h1>
+      <p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+        A supervisão clínica é um espaço de refúgio e rigor, onde a prática psicoterapêutica encontra a profundidade teórica necessária para o crescimento do profissional.
+      </p>
+      <div class="flex flex-wrap gap-6 pt-4">
+        <a href="consultas.html#agendamento" class="bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-surface-tint transition-all shadow-lg">Agendar Supervisão</a>
+        <a href="#modalidades" class="text-primary font-bold px-4 py-4 flex items-center gap-2 group">
+          Conhecer Modalidades
+          <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+    <div class="md:w-2/5 relative reveal">
+      <div class="aspect-[4/5] rounded-tl-[4rem] rounded-br-[4rem] overflow-hidden shadow-2xl relative z-10">
+        <img src="terapeuta.png" alt="Dra. Ana Beatriz – Supervisora Clínica" class="w-full h-full object-cover object-top"/>
+      </div>
+      <div class="absolute -bottom-8 -left-8 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl -z-10"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FILOSOFIA -->
+<section class="bg-surface-container-low py-24 px-6 md:px-10">
+  <div class="max-w-4xl mx-auto reveal">
+    <div class="bg-surface-container-high p-12 rounded-tl-[3rem] shadow-sm relative">
+      <span class="material-symbols-outlined text-tertiary text-6xl absolute -top-8 left-12 opacity-30">format_quote</span>
+      <h2 class="text-3xl md:text-4xl text-tertiary leading-snug font-serif italic">
+        "A supervisão não é apenas sobre o caso, é sobre quem o terapeuta se torna enquanto cuida do outro. É o elo que sustenta a ética e a saúde do profissional."
+      </h2>
+      <div class="mt-8 flex items-center gap-4">
+        <div class="h-px w-12 bg-outline-variant"></div>
+        <p class="font-label text-sm uppercase tracking-widest text-on-surface-variant">Dra. Ana Beatriz</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODALIDADES -->
+<section id="modalidades" class="py-24 px-6 md:px-10 max-w-7xl mx-auto">
+  <div class="mb-16 text-center reveal">
+    <span class="text-secondary font-bold uppercase tracking-widest text-xs mb-4 block">Modalidades de Apoio</span>
+    <h2 class="text-4xl md:text-5xl text-primary mb-6 font-serif">Como funcionam as sessões</h2>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-8 reveal">
+    <!-- Individual -->
+    <div class="md:col-span-7 bg-surface-container-low rounded-xl p-10 flex flex-col justify-between hover:bg-surface-container-high transition-colors group">
+      <div>
+        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-8 shadow-sm">
+          <span class="material-symbols-outlined text-primary text-3xl">person</span>
+        </div>
+        <h3 class="text-3xl text-primary mb-4 font-serif">Supervisão Individual</h3>
+        <p class="text-on-surface-variant text-lg leading-relaxed mb-8 max-w-md">
+          Foco total na sua prática clínica — discussão profunda de casos complexos, desenvolvimento do seu estilo terapêutico pessoal e fortalecimento da identidade profissional.
+        </p>
+      </div>
+      <ul class="space-y-4 mb-8">
+        <li class="flex items-center gap-3 text-secondary font-medium">
+          <span class="material-symbols-outlined text-sm">check_circle</span>
+          Sessões semanais ou quinzenais
+        </li>
+        <li class="flex items-center gap-3 text-secondary font-medium">
+          <span class="material-symbols-outlined text-sm">check_circle</span>
+          Foco em Manejo Clínico e Gestão Emocional
+        </li>
+        <li class="flex items-center gap-3 text-secondary font-medium">
+          <span class="material-symbols-outlined text-sm">check_circle</span>
+          Disponível Online e Presencial
+        </li>
+      </ul>
+      <a href="consultas.html#agendamento" class="inline-flex items-center gap-2 text-primary font-bold group-hover:underline">
+        Solicitar disponibilidade
+        <span class="material-symbols-outlined text-sm">east</span>
+      </a>
+    </div>
+
+    <!-- Grupo -->
+    <div class="md:col-span-5 bg-primary text-white rounded-xl p-10 flex flex-col justify-between overflow-hidden relative">
+      <div class="relative z-10">
+        <div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-8 shadow-inner">
+          <span class="material-symbols-outlined text-white text-3xl">groups</span>
+        </div>
+        <h3 class="text-3xl mb-4 font-serif">Grupos de Estudos</h3>
+        <p class="text-on-primary/80 text-lg leading-relaxed mb-8">
+          A troca entre pares potencializada pela mediação de uma supervisora experiente. Aprenda com a diversidade de casos clínicos em ambiente acolhedor e estimulante.
+        </p>
+        <a href="consultas.html#agendamento" class="inline-block bg-white text-primary px-6 py-3 rounded-full font-bold hover:bg-surface-variant transition-colors">Ver próximos grupos</a>
+      </div>
+      <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-white/10 rounded-full blur-2xl"></div>
+    </div>
+
+    <!-- Abordagens -->
+    <div class="md:col-span-12 bg-surface-container-highest rounded-xl p-10 flex flex-col md:flex-row items-center gap-12 reveal">
+      <div class="md:w-1/2">
+        <h3 class="text-3xl text-primary mb-4 font-serif">Abordagens Especializadas</h3>
+        <p class="text-on-surface-variant text-lg leading-relaxed">
+          Ofereço supervisão em diferentes linhas teóricas — Psicanálise Contemporânea, TCC, Fenomenologia-Existencial — adaptadas ao contexto e demandas do supervisionando.
+        </p>
+      </div>
+      <div class="md:w-1/2 flex flex-wrap gap-3">
+        <span class="px-6 py-2 bg-white rounded-full border border-outline-variant/30 text-primary font-medium">Psicanálise</span>
+        <span class="px-6 py-2 bg-white rounded-full border border-outline-variant/30 text-primary font-medium">TCC</span>
+        <span class="px-6 py-2 bg-white rounded-full border border-outline-variant/30 text-primary font-medium">Fenomenologia</span>
+        <span class="px-6 py-2 bg-white rounded-full border border-outline-variant/30 text-primary font-medium">Infanto-Juvenil</span>
+        <span class="px-6 py-2 bg-white rounded-full border border-outline-variant/30 text-primary font-medium">Adultos</span>
+        <span class="px-6 py-2 bg-white rounded-full border border-outline-variant/30 text-primary font-medium">Ansiedade & Depressão</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="bg-surface py-24 px-6 md:px-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 reveal">
+      <span class="text-secondary font-bold uppercase tracking-widest text-xs mb-4 block">Indicação</span>
+      <h2 class="text-4xl md:text-5xl text-primary font-serif">Para quem é a supervisão?</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
+      <div class="bg-surface-container-low p-8 rounded-xl hover:shadow-lg transition-all">
+        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-primary">school</span>
+        </div>
+        <h3 class="text-xl font-serif text-primary mb-3">Psicólogos em Formação</h3>
+        <p class="text-on-surface-variant text-sm leading-relaxed">Para quem está nos estágios finais da faculdade ou no início da carreira clínica, buscando orientação e segurança técnica.</p>
+      </div>
+      <div class="bg-surface-container-low p-8 rounded-xl hover:shadow-lg transition-all">
+        <div class="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-secondary">work</span>
+        </div>
+        <h3 class="text-xl font-serif text-primary mb-3">Profissionais em Atuação</h3>
+        <p class="text-on-surface-variant text-sm leading-relaxed">Para clínicos com consultório estabelecido que buscam aprofundamento teórico, revisão de casos complexos e desenvolvimento contínuo.</p>
+      </div>
+      <div class="bg-surface-container-low p-8 rounded-xl hover:shadow-lg transition-all">
+        <div class="w-12 h-12 bg-tertiary/10 rounded-full flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-tertiary">psychology</span>
+        </div>
+        <h3 class="text-xl font-serif text-primary mb-3">Grupos de Estudo</h3>
+        <p class="text-on-surface-variant text-sm leading-relaxed">Para grupos de profissionais que desejam construir um espaço coletivo de reflexão, revisão de casos e crescimento compartilhado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="py-24 px-6 md:px-10 bg-surface-container-low">
+  <div class="max-w-5xl mx-auto bg-white rounded-[2rem] p-12 md:p-20 shadow-sm text-center relative overflow-hidden reveal">
+    <div class="relative z-10">
+      <h2 class="text-4xl md:text-6xl text-primary mb-8 leading-tight font-serif">Pronta para elevar o nível <br/>da sua clínica?</h2>
+      <p class="text-on-surface-variant text-xl mb-12 max-w-2xl mx-auto">
+        Inicie sua jornada de supervisão comigo e garanta mais segurança técnica e saúde emocional para sua prática diária.
+      </p>
+      <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+        <a href="consultas.html#agendamento" class="bg-primary text-white px-10 py-5 rounded-full text-lg font-bold shadow-lg hover:shadow-xl transition-all">Solicitar Informações</a>
+        <a href="https://wa.me/5511999999999" target="_blank" class="flex items-center gap-2 text-primary font-bold px-10 py-5 hover:opacity-70 transition-opacity">
+          <span class="material-symbols-outlined">chat</span>
+          Falar via WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-[#f5f3ef] w-full border-t border-outline-variant/20">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-6 md:px-10 py-16 max-w-7xl mx-auto font-sans text-sm tracking-wide">
+    <div class="space-y-6">
+      <div class="text-xl font-serif text-primary italic">Dra. Ana Beatriz</div>
+      <p class="text-slate-500">Psicóloga Clínica · CRP 06/000000<br/>Excelência em psicoterapia com profundidade humana e rigor científico.</p>
+      <div class="flex gap-4">
+        <a href="https://instagram.com" target="_blank" class="text-primary hover:opacity-70 transition-opacity" aria-label="Instagram">
+          <span class="material-symbols-outlined">photo_camera</span>
+        </a>
+        <a href="mailto:contato@dranabeatriz.com.br" class="text-primary hover:opacity-70 transition-opacity" aria-label="E-mail">
+          <span class="material-symbols-outlined">alternate_email</span>
+        </a>
+        <a href="https://wa.me/5511999999999" target="_blank" class="text-primary hover:opacity-70 transition-opacity" aria-label="WhatsApp">
+          <span class="material-symbols-outlined">chat</span>
+        </a>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold text-primary uppercase tracking-widest text-xs">Serviços</h4>
+      <ul class="space-y-2">
+        <li><a href="consultas.html" class="text-slate-500 hover:text-secondary transition-all">Psicoterapia Online</a></li>
+        <li><a href="consultas.html" class="text-slate-500 hover:text-secondary transition-all">Psicoterapia Presencial</a></li>
+        <li><a href="supervisao.html" class="text-slate-500 hover:text-secondary transition-all">Supervisão Clínica</a></li>
+        <li><a href="cursos.html" class="text-slate-500 hover:text-secondary transition-all">Cursos & Workshops</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold text-primary uppercase tracking-widest text-xs">Institucional</h4>
+      <ul class="space-y-2">
+        <li><a href="sobre.html" class="text-slate-500 hover:text-secondary transition-all">Sobre mim</a></li>
+        <li><a href="#" class="text-slate-500 hover:text-secondary transition-all">Política de Privacidade</a></li>
+        <li><a href="#" class="text-slate-500 hover:text-secondary transition-all">Termos de Uso</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold text-primary uppercase tracking-widest text-xs">Newsletter</h4>
+      <p class="text-slate-500">Receba reflexões sobre saúde mental mensalmente.</p>
+      <div class="flex gap-2">
+        <input type="email" placeholder="Seu e-mail" class="bg-white border-none rounded-lg px-4 py-2 w-full text-sm focus:ring-2 focus:ring-primary/30 outline-none"/>
+        <button class="bg-secondary text-white px-4 py-2 rounded-lg">
+          <span class="material-symbols-outlined text-sm">send</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 md:px-10 py-6 border-t border-slate-200 text-center">
+    <p class="text-slate-500 text-xs">© 2025 Dra. Ana Beatriz – Psicóloga Clínica. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menu-toggle').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.toggle('open');
+  });
+  document.querySelectorAll('.reveal').forEach(el => {
+    new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); } });
+    }, { threshold: 0.1 }).observe(el);
+  });
+</script>
+</body>
+</html>
